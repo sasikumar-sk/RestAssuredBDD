@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.api.test.LamdaBDD_RestAssured_test
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 19.38 s -- in com.api.test.LamdaBDD_RestAssured_test
